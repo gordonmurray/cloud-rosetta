@@ -1,24 +1,24 @@
 # Cloud Rosetta Database Statistics
 
-**Generated:** 2026-12-15 21:24:08 UTC
-**Database Version:** 20261215.212407
-**Last Updated:** 2026-12-15 21:24:08
+**Generated:** 2026-12-16 13:18:20 UTC
+**Database Version:** 20261216.131820
+**Last Updated:** 2026-12-16 13:18:20
 
-## Resource Mappings: 19423
+## Resource Mappings: 19485
 
 ### By Category:
-- **Network**: 3141 resources
-- **Database**: 3130 resources
-- **Storage**: 2820 resources
-- **Compute**: 1567 resources
-- **Iam**: 1565 resources
-- **Container**: 1253 resources
-- **Serverless**: 1252 resources
-- **Monitoring**: 1252 resources
-- **Vpn**: 939 resources
-- **Messaging**: 939 resources
-- **Backup**: 939 resources
-- **Cdn**: 626 resources
+- **Network**: 3151 resources
+- **Database**: 3140 resources
+- **Storage**: 2829 resources
+- **Compute**: 1572 resources
+- **Iam**: 1570 resources
+- **Container**: 1257 resources
+- **Serverless**: 1256 resources
+- **Monitoring**: 1256 resources
+- **Vpn**: 942 resources
+- **Messaging**: 942 resources
+- **Backup**: 942 resources
+- **Cdn**: 628 resources
 
 ## Instance Types: 76
 
